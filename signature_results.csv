@@ -1,0 +1,28 @@
+condition,dataset,cell,mass,percentile,draws beating it,fold over null p95,direction log2(up/down),best gene,best rank,genes in top 100
+Menadione cell 2,tahoe,2,0.6423,100.0,0,13345.9989,31.4746,TXNRD1,1,1
+Menadione 50 uM,tahoe,0,0.2276,99.995,1,3528.3966,24.7844,TXNRD1,1,1
+Menadione,tahoe,0,0.3183,99.995,1,4543.3265,25.5582,TXNRD1,1,1
+Menadione cell 1,tahoe,1,0.0494,99.845,31,103.9731,12.8741,TXNRD1,2,1
+DDIT3 knockdown,k562,0,0.0293,99.635,73,30.2367,8.3943,TRIB3,7,1
+Menadione in K562 (off distribution),k562,0,0.0029,98.59,282,12.4872,0.6002,TXNRD1,21,1
+DMSO (vehicle),tahoe,0,0.0007,97.305,539,3.9855,13.0344,TXNRD1,56,1
+Hydrogen peroxide,tahoe,0,0.0006,97.26,548,4.308,14.5405,TXNRD1,57,1
+KEAP1 knockdown (K562),k562,0,0.0026,96.765,647,2.7091,-5.0189,TXNRD1,43,1
+Menadione 0.5 uM,tahoe,0,0.0002,96.225,755,1.8331,13.7239,TXNRD1,80,1
+Bortezomib,tahoe,0,0.0001,95.84,832,1.5449,21.55,TXNRD1,84,1
+NFE2L2 knockdown (K562),k562,0,0.0008,95.515,897,1.1932,-3.4992,TRIB3,67,1
+KLF4 knockdown,k562,0,0.0016,94.93,1014,0.9884,5.575,TRIB3,68,1
+Fenofibrate,tahoe,0,0.0,93.955,1209,0.5784,19.5728,TXNRD1,121,0
+N-acetylcysteine,tahoe,0,0.0,93.925,1215,0.585,9.4783,TXNRD1,124,0
+Panobinostat,tahoe,0,0.0001,92.455,1509,0.3346,13.6499,TXNRD1,140,0
+Simvastatin,tahoe,0,0.0,91.21,1758,0.1244,14.9814,TXNRD1,176,0
+tBHQ,tahoe,0,0.0,90.24,1952,0.0103,-1.5784,TXNRD1,405,0
+MG132,tahoe,0,0.0,90.205,1959,0.1402,13.4699,TXNRD1,229,0
+Metformin,tahoe,0,0.0,90.11,1978,0.0082,0.6681,TXNRD1,465,0
+Sulforaphane,tahoe,0,0.0,90.09,1982,0.0201,-2.2053,TXNRD1,350,0
+Rosiglitazone,tahoe,0,0.0,90.0,2000,0.0004,-5.5958,TXNRD1,654,0
+Diethyl maleate,tahoe,0,0.0,89.985,2003,0.103,22.0072,TXNRD1,211,0
+Dimethyl fumarate,tahoe,0,0.0,89.87,2026,0.0003,-13.8032,TXNRD1,568,0
+Pioglitazone,tahoe,0,0.0,89.85,2030,0.0001,-3.6872,TXNRD1,708,0
+PPARG knockdown,k562,0,0.0,86.425,2715,0.0599,-4.8077,TRIB3,273,0
+ATF4 knockdown,k562,0,0.0,84.755,3049,0.009,0.4378,APOE,567,0
